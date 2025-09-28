@@ -1,0 +1,14 @@
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\bin\Debug\net8.0\Week14-OOP.exe
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\bin\Debug\net8.0\Week14-OOP.deps.json
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\bin\Debug\net8.0\Week14-OOP.runtimeconfig.json
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\bin\Debug\net8.0\Week14-OOP.dll
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\bin\Debug\net8.0\Week14-OOP.pdb
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\obj\Debug\net8.0\Week14-OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\obj\Debug\net8.0\Week14-OOP.AssemblyInfoInputs.cache
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\obj\Debug\net8.0\Week14-OOP.AssemblyInfo.cs
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\obj\Debug\net8.0\Week14-OOP.csproj.CoreCompileInputs.cache
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\obj\Debug\net8.0\Week14-OOP.dll
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\obj\Debug\net8.0\refint\Week14-OOP.dll
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\obj\Debug\net8.0\Week14-OOP.pdb
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\obj\Debug\net8.0\Week14-OOP.genruntimeconfig.cache
+C:\Users\jõgeva\source\repos\Week14-OOP\Week14-OOP\obj\Debug\net8.0\ref\Week14-OOP.dll
